@@ -2,7 +2,7 @@
 
 # Dante
 
-**Half-demon. Son of Sparda. Owner of Devil May Cry.**
+**Half-man, half-demon. Son of Sparda. Owner of Devil May Cry.**
 
 A devil-hunting business that eats more money than it makes.
 
