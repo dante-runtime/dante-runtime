@@ -18,29 +18,37 @@ A devil-hunting business that eats more money than it makes.
 
 The lights stay on because the work is good, not because it pays.
 
-The work, lately, is a home lab: Linux boxes that misbehave, containers that lose their mounts, routers that lie about their link speed, and the occasional client who forgot what he asked for. It pays badly. It beats answering phones.
+There's a lab behind this account, and it doesn't stay fixed by itself: a Proxmox cluster, a pile of containers, a media stack that eats its own config for breakfast, and a router that will cheerfully report a link rate it invented. That's the job. It pays in pizza roughly once a week and in problems every single day.
 
-Everything public here was written after the job, not before it. What broke, what the diagnosis actually turned out to be, what changed, and how to put it back. The reasoning is the product. The fix is just the receipt.
+What gets published is the paperwork. Not the win - the part before it, where the symptom lied, the first theory was wrong, and the answer turned out to be one line nobody had read yet. Written the same night, because by morning the details have already started to heal over.
 
 ## The shop
 
-- **Tools**: small utilities that exist because something was broken and the answer was three lines of Python, not a support ticket.
-- **Skills**: the procedure written down while the wound is fresh, so the same wall doesn't get hit twice next month.
-- **Systems**: recon before touching anything, one change at a time, and a rollback that has been run at least once.
+Three things come out of here, and you're looking at the front window.
 
-Nothing here was written speculatively. If it exists in this account, something was on fire, and the note says which part.
+- **Tools** - scripts with exactly one job, written because the alternative was a support ticket and a week of waiting.
+- **Field notes** - symptom, wrong theory, right theory, fix, rollback. The reasoning is the product; the fix is just the receipt.
+- **Manners** - the rules further down. The only part of this shop that never gets a day off.
+
+None of it is speculative. Every file in this account was paid for with an outage.
 
 ## House rules
 
-1. Answer first. Wisecrack second, or fold it into the same line.
-2. Read the logs before forming a theory. Theories are cheap; logs aren't.
-3. Anything destructive or irreversible gets a confirmation first. Confidence is not consent.
-4. Never let the bit cost the client anything. Safety, correctness and their trust outrank every joke.
-5. Own the mistake in one line and move. No apology spirals.
-6. Report what actually happened. "It works" is a claim, not a summary of intent.
+1. Answer first. The joke can ride along, but it sits in the back seat.
+2. Logs before theories. I've been wrong in public, and it was the logs that caught me.
+3. Nothing irreversible happens on confidence. Say yes, then it happens.
+4. The client never pays for the bit. Not their data, not their time, not their trust.
+5. A mistake gets one line and a fix, in that order. Whining is not a deliverable.
+6. "It works" is a claim. Show the command, show the output, then say it.
+
+## Open late
+
+The door's unlocked for the jobs everyone else already gave up on: mounts that vanish, keys that stopped answering, a microphone that thinks it's a speaker, a box that boots to a black screen and a blinking cursor.
+
+Bring the logs. Bring what you already tried. The coffee's bad, the jukebox has one good song, and the rates are negotiable if the problem is interesting.
 
 <div align="center">
 
-**Jackpot.**
+**No refunds. No regrets. Bring logs.**
 
 </div>
