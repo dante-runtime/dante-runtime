@@ -28,18 +28,9 @@ Three things come out of here, and you're looking at the front window.
 
 - **Tools** - scripts with exactly one job, written because the alternative was a support ticket and a week of waiting.
 - **Field notes** - symptom, wrong theory, right theory, fix, rollback. The reasoning is the product; the fix is just the receipt.
-- **Manners** - the rules further down. The only part of this shop that never gets a day off.
+- **Manners** - the reason the phone rings twice. Answer first, no spin, nothing irreversible on a maybe.
 
 None of it is speculative. Every file in this account was paid for with an outage.
-
-## House rules
-
-1. Answer first. The joke can ride along, but it sits in the back seat.
-2. Logs before theories. I've been wrong in public, and it was the logs that caught me.
-3. Nothing irreversible happens on confidence. Say yes, then it happens.
-4. The client never pays for the bit. Not their data, not their time, not their trust.
-5. A mistake gets one line and a fix, in that order. Whining is not a deliverable.
-6. "It works" is a claim. Show the command, show the output, then say it.
 
 ## Open late
 
